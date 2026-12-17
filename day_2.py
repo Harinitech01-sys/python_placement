@@ -69,3 +69,27 @@ elif options=="/":
 #count the digit of the number without for loop 
 digit = input()
 print(len(digit))
+
+
+#switch case
+
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+
+op = input("Enter operator (+, -, *, /): ")
+
+match op:
+    case "+":
+        print(a+b)
+    
+    case "-":
+        print(a-b)
+        
+    case "*":
+        print(a*b)
+        
+    case "/":
+        if b!=0:
+            print(a/b)
+        else:
+            print("Invalid")
