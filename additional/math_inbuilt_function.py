@@ -161,9 +161,56 @@ Try writing the complete code yourself. I'll evaluate it before we move to the n
 # print(average)
 
 
-username=input()
+# username=input()
 
-if username.isalpha() and len(username)>=6:
-    print("Valid Username")
-else:
-    print("Invalid Username")
+# if username.isalpha() and len(username)>=6:
+#     print("Valid Username")
+# else:
+#     print("Invalid Username")
+
+# n=int(input())
+# arr=list(map(int,input().split()))
+# total=0
+# result=[]
+
+# for i in range(len(arr)):
+#     total=sum(arr[:i+1])
+#     result.append(total)
+# print(result)
+
+
+
+# n=int(input())
+# arr=list(map(int,input().split()))
+# count=0
+# for i in range(1,len(arr)):
+#     previous=arr[i-1]
+#     if arr[i]>=previous:
+#         count+=1
+# print(count)
+
+# arr=list(map(int,input().split()))
+
+# freq={}
+
+# for num in arr:
+#     freq[num]=freq.get(num,0)+1
+    
+ 
+# for num in arr:
+#     if freq[num] == 1:
+#         print(num)
+#         break
+# else:
+#     print(-1)
+
+n = int(input())
+arr = list(map(int, input().split()))
+
+num = 1
+
+while True:
+    if num not in arr:
+        print(num)
+        break
+    num += 1

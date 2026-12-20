@@ -50,3 +50,20 @@
 # else:
 #     print(-1)
 
+n=int(input())
+arr=list(map(int,input().split()))
+count = 1
+maximum = 1
+
+for i in range(1, len(arr)):
+    previous = arr[i-1]
+
+    if arr[i] >= previous:
+        count += 1
+    else:
+        count = 1
+
+    if count > maximum:
+        maximum = count
+
+print(maximum)
