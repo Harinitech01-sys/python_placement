@@ -139,18 +139,56 @@
 # arr2=list(map(int,input().split()))
 # print(set(arr1).union(set(arr2)))
 
-arr1 = list(map(int, input().split()))
-arr2 = list(map(int, input().split()))
+# arr1 = list(map(int, input().split()))
+# arr2 = list(map(int, input().split()))
 
-arr = arr1 + arr2
-arr.sort()
+# arr = arr1 + arr2
+# arr.sort()
 
-print(*arr)
+# print(*arr)
 
-s=input()
-print(a.swapcase())
+# s=input()
+# print(a.swapcase())
 
-s=input()
-s = "101101"
-print(int(s, 2))
+# s=input()
+# s = "101101"
+# print(int(s, 2))
 
+
+# s = input()
+
+# values = {
+#     'I': 1,
+#     'V': 5,
+#     'X': 10,
+#     'L': 50,
+#     'C': 100,
+#     'D': 500,
+#     'M': 1000
+# }
+
+# total = 0
+
+# for i in range(len(s)):
+#     if i+1<len(s) and values[s[i]]<values[s[i+1]]:
+#         total-=values[s[i]]
+#     else:
+#         total-=values[s[i]]
+# print(total)
+
+
+
+# n=int(input())
+# num=1
+# for i in range(1,n):
+#     for j in range(1,i+1):
+#         print(num,end="")
+#     print()    
+
+n=int(input())
+result=""
+while n >0:
+    digit=n%10
+    
+match case:
+    case 
