@@ -185,10 +185,49 @@
 #         print(num,end="")
 #     print()    
 
-n=int(input())
-result=""
-while n >0:
-    digit=n%10
+# n=int(input())
+# result=""
+# while n >0:
+#     digit=n%10
     
-match case:
-    case 
+# s = input()
+# t = input()
+
+# maximum = 0
+
+# for i in range(len(s)):
+#     for j in range(len(t)):
+#         x = i
+#         y = j
+#         count = 0
+
+#         while x < len(s) and y < len(t) and s[x] == t[y]:
+#             x += 1
+#             y += 1
+#             count += 1
+
+#         maximum = max(maximum, count)
+
+# print(maximum)
+
+
+
+
+
+# s = input()
+
+# count = 1
+# res = ""
+
+# for i in range(1, len(s)):
+#     if s[i-1] == s[i]:
+#         count += 1
+#     else:
+#         res += s[i-1] + str(count)
+#         count = 1
+
+# if len(s) > 0:
+#     res += s[-1] + str(count)
+
+# print(res)
+/
