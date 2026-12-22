@@ -230,4 +230,16 @@
 #     res += s[-1] + str(count)
 
 # print(res)
-/
+
+# arr=list(map(int,input().split()))
+# maximum=arr[-1]
+# result=[maximum]
+
+# for i in range(len(arr)-2,-1,-1):
+#     if arr[i]>maximum:
+#         maximum=arr[i]
+#         result.append(maximum)
+# result.reverse()
+# print(*result)
+
+
