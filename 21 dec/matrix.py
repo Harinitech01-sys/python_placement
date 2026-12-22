@@ -54,4 +54,56 @@ print("--secondary diagonal--")
 for i in range(r):
     for j in range(c):
         if i+j==c-1:
-            print(matrix[i][j])
+            print(matrix[i][j])                                                                   
+            
+            
+r, c = map(int, input().split())
+
+matrix = []
+
+for i in range(r):
+    row = list(map(int, input().split()))
+    matrix.append(row)
+
+for i in range(r):
+    matrix[i].sort()
+
+for i in range(r):
+    print(*matrix[i])
+    
+    
+r, c = map(int, input().split())
+
+matrix = []
+
+for i in range(r):
+    row = list(map(int, input().split()))
+    matrix.append(row)
+
+found = False
+
+for i in range(r):
+
+    minimum = min(matrix[i])
+
+    for j in range(c):
+
+        if matrix[i][j] == minimum:
+
+            is_saddle = True
+
+            for k in range(r):
+                if matrix[k][j] > minimum:
+                    is_saddle = False
+                    break
+
+            if is_saddle:
+                print(minimum)
+                found = True
+                break
+
+    if found:
+        break
+
+if not found:
+    print("No saddle point")
