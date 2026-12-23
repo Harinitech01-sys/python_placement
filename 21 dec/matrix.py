@@ -107,3 +107,16 @@ for i in range(r):
 
 if not found:
     print("No saddle point")
+    r, c = map(int, input().split())
+
+matrix = []
+
+for i in range(r):
+    row = list(map(int, input().split()))
+    matrix.append(row)
+
+for i in range(r):
+    for j in range(c):
+
+        if i == 0 or i == r-1 or j == 0 or j == c-1:
+            print(matrix[i][j], end=" ")
